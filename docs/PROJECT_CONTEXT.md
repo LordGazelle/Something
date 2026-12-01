@@ -289,6 +289,7 @@
 | `docs/ROADMAP.md` | Фази розробки (писалось для Warlocks) |
 | `docs/HANDOFF_CHATGPT.md` | Бриф для рев'ю в ChatGPT (Warlocks) |
 | `docs/research/market-analysis.md` | Ринок: Warlocks + Loadout |
+| `docs/CAR_COMBAT_GAME.md` | **Самодостатній документ ідеї перегонів (без Warlocks)** |
 | `docs/research/car-combat-analysis.md` | Ринок і дизайн: бойові перегони |
 | `docs/research/lenses-car-combat.md` | 100 лінз Шелла: перегони |
 | `docs/prompts/game-idea-analysis.md` | Промт для аналізу ідей ігор |
